@@ -1,0 +1,8 @@
+model,parameters,mean_ap,sd_ap
+Logistic Regression,"{""model__C"": 0.1}",0.2277261218118595,0.019427859410875135
+Logistic Regression,"{""model__C"": 1}",0.22652380702280386,0.019181905102594186
+Logistic Regression,"{""model__C"": 10}",0.22627411304732523,0.019048851122987473
+Random Forest,"{""model__max_depth"": 10, ""model__min_samples_leaf"": 2}",0.28061025547438717,0.015637728650363156
+Random Forest,"{""model__max_depth"": 10, ""model__min_samples_leaf"": 8}",0.28980296540855494,0.012486963842313726
+Random Forest,"{""model__max_depth"": null, ""model__min_samples_leaf"": 2}",0.2685369064284868,0.006287984030738622
+Random Forest,"{""model__max_depth"": null, ""model__min_samples_leaf"": 8}",0.2788321996152793,0.011806661357579101

@@ -1,0 +1,13 @@
+{
+  "source_url": "https://www.kaggle.com/datasets/miadul/customer-churn-prediction-business-dataset",
+  "api_url": "https://www.kaggle.com/api/v1/datasets/view/miadul/customer-churn-prediction-business-dataset",
+  "retrieved_date": "2026-10-05",
+  "version": 1,
+  "publisher": "Arif Miah",
+  "license": "Apache 2.0",
+  "data_origin": "synthetic",
+  "archive_sha256": "df0a4aa6f51391fe7c7ef335d555a7e91505445d77cecd76ffb31b3dd2646272",
+  "files": {
+    "customer_churn_business_dataset.csv": "ab66147e66ca89c38a2a010c51d596e30ea06eb8b6819a5289b5468f027ebd03"
+  }
+}

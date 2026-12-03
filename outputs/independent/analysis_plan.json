@@ -1,0 +1,26 @@
+{
+  "seed": 20261103,
+  "input": "data/raw/customer_churn_business_dataset.csv",
+  "input_sha256": "ab66147e66ca89c38a2a010c51d596e30ea06eb8b6819a5289b5468f027ebd03",
+  "partitions": "Stratified 60/20/20 customer split",
+  "tuning": "Three fold training cross validation by average precision",
+  "probability_selection": "Original versus training CV sigmoid; validation Brier score",
+  "model_selection": "Highest validation average precision",
+  "threshold": "Maximum validation F2; highest threshold resolves ties",
+  "test": "Evaluate once after model and threshold decisions are saved",
+  "capacity_shares": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "fixed_tiers": [
+    0.3,
+    0.65
+  ],
+  "primary_hypotheses": [
+    "Resolution duration mean equality",
+    "Contract and label independence"
+  ],
+  "independence": "No legacy code, fitted model, table, score or report is read"
+}

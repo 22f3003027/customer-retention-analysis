@@ -1,0 +1,36 @@
+source_field,analysis_field,meaning,units,type,purpose
+customer_id,customer_id,Customer identifier,Identifier,identifier,Audit only
+gender,gender,Reported gender category,Category,categorical,Customer context
+age,age,Customer age,Years,numeric,Customer context
+country,country,Unverified country label,Category,categorical,Excluded geography
+city,city,Unverified city label,Category,categorical,Excluded geography
+customer_segment,customer_segment,Individual SME or Enterprise,Category,categorical,Customer context
+tenure_months,tenure_months,Subscription tenure at snapshot,Months,numeric,PS1 and PS3
+signup_channel,signup_channel,Account acquisition channel,Category,categorical,Customer context
+contract_type,contract_type,Monthly Quarterly or Yearly commitment,Category,categorical,Primary hypothesis and PS3
+monthly_logins,monthly_logins,Monthly login count,Logins per source month,numeric,PS1 and PS3
+weekly_active_days,weekly_active_days,Reported weekly activity,Days per source week,numeric,PS1 and PS3
+avg_session_time,avg_session_time,Average session duration,Unspecified source time units,numeric,PS1 and PS3
+features_used,features_used,Number of product features used,Count,numeric,PS1 and PS3
+usage_growth_rate,usage_growth_rate,Source usage growth indicator,Fraction baseline period unspecified,numeric,PS1 and PS3
+last_login_days_ago,last_login_days_ago,Time since last login,Days,numeric,PS1 and PS3
+monthly_fee,monthly_charges,Monthly subscription charge,Source monetary units currency unspecified,numeric,PS1 and PS3
+total_revenue,total_revenue,Simulated cumulative account revenue,Source monetary units,numeric,Excluded deterministic field
+payment_method,payment_method,Account payment method,Category,categorical,PS1 and PS3
+payment_failures,payment_failures,Recorded failed payments,Count window unspecified,numeric,PS1 and PS3
+discount_applied,discount_applied,Discount indicator,Yes or No,categorical,PS1 and PS3
+price_increase_last_3m,price_increase_last_3m,Recent price increase indicator,Yes or No over source three months,categorical,PS1 and PS3
+support_tickets,support_tickets,Support tickets,Count window unspecified,numeric,PS2 and PS3
+avg_resolution_time,resolution_time,Average support resolution duration,Unspecified source time units,numeric,PS2 and PS3
+complaint_type,complaint_type,Complaint category including literal None,Category,categorical,PS2 and PS3
+csat_score,csat_score,Customer satisfaction score,Scale 1 to 5,numeric,PS2 and PS3
+escalations,escalations,Support escalations,Count window unspecified,numeric,PS2 and PS3
+email_open_rate,email_open_rate,Email open fraction,Fraction window unspecified,numeric,PS3
+marketing_click_rate,marketing_click_rate,Marketing click fraction,Fraction window unspecified,numeric,PS3
+nps_score,nps_score,Source customer recommendation score,Scale minus 100 to 100,numeric,PS3
+survey_response,survey_response,Survey response category,Category,categorical,PS3
+referral_count,referral_count,Recorded referrals,Count window unspecified,numeric,PS3
+churn,churn,Rule generated synthetic target label,Binary 0 or 1 no dated outcome,target,Outcome
+Derived,support_intensity,Tickets divided by tenure,Count per tenure month with ticket window unspecified,derived,Descriptive only
+Derived,revenue_per_month,Total revenue divided by tenure,Source monetary units per tenure month,derived,Descriptive only redundant
+Derived,activity_ratio,Monthly logins divided by 30,Average logins per assumed 30 day month,derived,Descriptive only not active day fraction

@@ -1,0 +1,68 @@
+{
+  "selected_model": "Random Forest",
+  "selection_basis": "Validation average precision",
+  "models": {
+    "Logistic Regression": {
+      "best_params": {
+        "model__C": 0.1
+      },
+      "training_cv_ap": 0.2277261218118595,
+      "probability_version": "sigmoid",
+      "validation_raw_brier": 0.08593527695895405,
+      "validation_sigmoid_brier": 0.08575871471701314,
+      "threshold": 0.09484173272672125
+    },
+    "Random Forest": {
+      "best_params": {
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 8
+      },
+      "training_cv_ap": 0.28980296540855494,
+      "probability_version": "sigmoid",
+      "validation_raw_brier": 0.07909118594651864,
+      "validation_sigmoid_brier": 0.07761271873210966,
+      "threshold": 0.09950347579129115
+    }
+  },
+  "features": [
+    "gender",
+    "age",
+    "customer_segment",
+    "tenure_months",
+    "signup_channel",
+    "contract_type",
+    "monthly_logins",
+    "weekly_active_days",
+    "avg_session_time",
+    "features_used",
+    "usage_growth_rate",
+    "last_login_days_ago",
+    "monthly_charges",
+    "payment_method",
+    "payment_failures",
+    "discount_applied",
+    "price_increase_last_3m",
+    "support_tickets",
+    "resolution_time",
+    "complaint_type",
+    "csat_score",
+    "escalations",
+    "email_open_rate",
+    "marketing_click_rate",
+    "nps_score",
+    "survey_response",
+    "referral_count"
+  ],
+  "excluded": [
+    "customer_id",
+    "country",
+    "city",
+    "total_revenue",
+    "support_intensity",
+    "revenue_per_month",
+    "activity_ratio",
+    "churn"
+  ],
+  "seed": 20261103,
+  "source_sha256": "ab66147e66ca89c38a2a010c51d596e30ea06eb8b6819a5289b5468f027ebd03"
+}

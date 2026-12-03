@@ -1,0 +1,11 @@
+check,value,decision
+Source rows,10000,Raw file preserved
+Source fields,32,32 documented variables
+Exact duplicate rows,0,Remove exact duplicate rows only
+Repeated customer IDs after exact deduplication,0,Different repeated observations cause failure
+Missing source cells after whitespace cleanup,0,Training fold imputation available for predictors
+Literal None complaint category,2045,Retain as a category
+Zero tenure records,0,Derived tenure ratios remain undefined
+Duration populated for zero ticket accounts,3012,Ticket contact sensitivity analysis
+Revenue equals charge times tenure,10000,Exclude redundant revenue predictors
+Final rows,10000,No outlier removal based on outcome
