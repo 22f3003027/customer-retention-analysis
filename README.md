@@ -1,4 +1,4 @@
-# BDM customer retention analysis
+# Customer retention analysis
 
 Analysis notebook and supporting files for an IIT Madras BDM secondary-data project.
 

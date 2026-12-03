@@ -3,7 +3,7 @@
   ".gitignore": "d042ee7426a7496bb2d577fcdf7a4ae504fc145fd322e119a4631404a44ae49b",
   "LICENSE_DATA.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
   "pytest.ini": "2d03571c00c4456d3acbc6474ec3cfd361de35d7a798ecfa372eed69d4c537b2",
-  "README.md": "3959e7c756681b275a5545d444eb335e1d1fb934799582084c403e8545cb6abe",
+  "README.md": "a6bbd6b7d62e8f2accd27b2cde549fc3c9a3169221cba240e42316bb9f87792c",
   "requirements-lock.txt": "4bd784804af0a43ab31ece4dc7f1d3b4d45414e62a92120c06f395eee88a1892",
   "requirements.txt": "57c8fcc0034090f0af34284566fb1abb4202f434034a29fbbead9ffdde32b821",
   "notebooks/churn_analysis.ipynb": "6b2c622b5cccc59fb83c6254719716a56cef6cf3e046fe7c153b8f296463dfd5",
